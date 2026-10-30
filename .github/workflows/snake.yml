@@ -1,7 +1,7 @@
 name: 🐍 Generate snake
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "0 0 * * 1"  # каждый понедельник 00:00 UTC = 07:00 по Барнаулу
   workflow_dispatch:
   push:
     branches: [main]
