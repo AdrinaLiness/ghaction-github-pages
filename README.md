@@ -1,4 +1,4 @@
-<h1 align="center">🛵 AdrinaLiness / курьер-кодер</h1>
+<h1 align="center">AdrinaLiness</h1>
 
 ###
 
