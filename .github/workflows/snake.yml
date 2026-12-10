@@ -1,7 +1,7 @@
 name: 🐍 Generate snake
 on:
   schedule:
-    - cron: "0 0 * * 1"  # каждый понедельник 00:00 UTC = 07:00 по Барнаулу
+    - cron: "17 0 * * 1"  # понедельник 00:17 UTC = 07:17 по Барнаулу (вне часа пик — GitHub не теряет запуск)
   workflow_dispatch:
   push:
     branches: [main]
@@ -20,7 +20,7 @@ jobs:
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
       - name: Публикация в ветку output
-        uses: crazy-max/ghaction-github-pages@v4
+        uses: crazy-max/ghaction-github-pages@v5
         with:
           target_branch: output
           build_dir: dist
