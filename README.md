@@ -4,8 +4,6 @@
 
 Змейка, которая каждый день съедает график контрибьюций [AdrinaLiness](https://github.com/AdrinaLiness)
 
-Перегенерируется автоматически **каждый день в 07:15 по Барнаулу** (00:15 UTC) через GitHub Actions.
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AdrinaLiness/ghaction-github-pages/refs/heads/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AdrinaLiness/ghaction-github-pages/refs/heads/output/github-contribution-grid-snake.svg" />
